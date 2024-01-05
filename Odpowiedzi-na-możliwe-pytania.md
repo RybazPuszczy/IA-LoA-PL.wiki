@@ -1,5 +1,5 @@
 ### Tworząc Pull Request, co wybieramy jako docelową gałąź?
-RybaZPolski/IA-LoA-PL - translation-**[NAZWA TŁUMACZONEGO PLIKU]**
+RybaZPolski/IA-LoA-PL - **translation**-_[NAZWA TŁUMACZONEGO PLIKU]_
 
 ### Czym są znaki takie jak  ?
 Są to znaki odpowiadające różnym symbolom obrażeń, testów atrybutów i innym ikonkom własnym gry Imperium Atakuje. Gorąca prośba, by nie usuwać ich z kodu.
