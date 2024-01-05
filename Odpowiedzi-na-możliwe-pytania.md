@@ -6,3 +6,6 @@ pojedynczy znak poprzedzony backslashem (\), to zazwyczaj jakiś znak specjalny.
 
 ### Czym jest {0}?
 Na miejscu {0} będzie pojawiać się nazwa figurki, np. Gaarkhan, czy Diala Passil. Tej nazwy nie jesteśmy w stanie odmienić, więc zostaje ona w przypadku mianownika. Gdy widzimy ten znak, wstawmy sobie imię i nazwisko jakiegoś bohatera i zastanówmy się jak okalający tekst sformułować, by brzmiało najlepiej stylistycznie.
+
+### Jak przetłumaczyć KEY w pierwszej linijce każdego pliku?
+w pierwszej linijce "English" zamieniamy na "Polish".
